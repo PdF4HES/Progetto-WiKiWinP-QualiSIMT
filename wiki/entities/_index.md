@@ -1,43 +1,30 @@
 ---
 type: meta
-title: "Entities Index"
-updated: 2026-04-07
+title: Entities Index
+updated: 2026-06-13
 tags:
   - meta
   - index
-  - entity
 status: evergreen
 related:
   - "[[index]]"
-  - "[[Andrej Karpathy]]"
-  - "[[hot]]"
-  - "[[LLM Wiki Pattern]]"
+  - "[[Wiki/sources/_index]]"
 ---
 
 # Entities Index
 
-Navigation: [[index]] | [[Wiki/concepts/_index|Concepts]] | [[Wiki/sources/_index|Sources]]
+Navigation: [[index]] | [[Wiki/sources/_index|Sources]] | [[Wiki/domains/_index|Domains]]
 
-All entity pages — people, organizations, products, and tools.
-
----
-
-## People
-
-- [[Andrej Karpathy]] — AI researcher, educator; originated the LLM Wiki pattern
+Organizzazioni, enti normatori e istituzioni rilevanti per il progetto.
 
 ---
 
-## Organizations
+## Enti e Istituzioni
 
-<!-- Add organization pages here -->
-
----
-
-## Products & Tools
-
-<!-- Add tool and product pages here -->
-
----
-
-## Add new entities here as they are identified during ingests.
+- [[Wiki/entities/ACCREDIA|ACCREDIA]] — Ente Unico nazionale di accreditamento (accreditamento laboratori medici secondo ISO 15189)
+- [[Wiki/entities/SIMTI|SIMTI]] — Società Italiana di Medicina Trasfusionale e Immunoematologia, autrice del Manuale degli Standard
+- [[Wiki/entities/AGENAS|AGENAS]] — Agenzia Nazionale per i Servizi Sanitari Regionali
+- [[Wiki/entities/EDQM|EDQM]] — European Directorate for the Quality of Medicines & HealthCare (Consiglio d'Europa)
+- [[Wiki/entities/Centro Nazionale Sangue|Centro Nazionale Sangue (CNS)]] — organo tecnico ex art.12 L.219/2005, gestisce SISTRA e linee guida nazionali
+- [[Wiki/entities/EMA|EMA]] — European Medicines Agency, agenzia UE per valutazione/supervisione dei medicinali
+- [[Wiki/entities/PIC-S|PIC/S]] — Pharmaceutical Inspection Co-operation Scheme, editore delle Guide PE 009-13 e PE 005-3

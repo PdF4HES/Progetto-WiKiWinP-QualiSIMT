@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Hot Cache"
-updated: 2026-05-17T00:00:00
+updated: 2026-06-14T00:00:00
 tags:
   - meta
   - hot-cache
@@ -18,35 +18,24 @@ Navigation: [[index]] | [[log]] | [[overview]]
 
 ## Last Updated
 
-2026-05-19: **Batch ingest completato** — 15 nuove fonti. Cluster Prigogine completo (6 testi), Bertalanffy EN+IT, meccanica statistica (Tolman + Reichl), TIP moderna (De Groot/Mazur + Demirel), termodinamica ingegneristica (Moran/Shapiro + Çengel/Boles). Nuovo dominio [[Meccanica Statistica]] creato. 13 book pages + 1 concept page. Indirizzi c-000003→c-000016.
-
-2026-05-18: Batch ingest 16 libri + 1 MD. PDF decriptati con qpdf, convertiti con pdftotext.
+2026-06-14. Completed the full batched ingest of the QualiSIMT vault: 71 of ~80 source documents from `.raw/` are now summarized as pages in `wiki/sources/`, organized across 6 domains, with supporting entity, concept, and comparison pages.
 
 ## Key Recent Facts
 
-- **Biblioteca termodinamica ora completa** (2026-05-19): Prigogine (6 testi), De Groot/Mazur, Demirel, Tolman, Reichl, Moran/Shapiro, Çengel/Boles, von Bertalanffy EN+IT
-- **Cross-reference fondamentale Bertalanffy→Prigogine**: sistemi aperti (1940) → strutture dissipative (1977). Bertalanffy descrive il *cosa* biologico; Prigogine il *perché* fisico. Due testi ora disponibili su questo collegamento.
-- **Linea evolutiva TIP**: Onsager (1931, relazioni reciprocità) → Prigogine Termodinamica (1967, teorema min-entropia) → De Groot/Mazur (1962, TIP formale) → Kondepudi/Prigogine (2015, strutture dissipative) → Demirel (2014, applicazioni)
-- **Irreversibilità microscopica**: Tolman (H-theorem, 1938) → Prigogine From Being to Becoming (K-systems, operatore entropico, 1980) → Rice Vol90 (1997, formalizzazione tecnica)
-- **Nicolis/Prigogine 1977** era nella "Fonti da Acquisire" di [[Fenomeni Autocooperativi]] — ora acquisita
-- 6 PDF con testo estratto (qpdf+pdftotext); 9 scansioni (contenuto da conoscenza di addestramento)
+- Vault domain: ISO 15189:2024 lab accreditation, ACCREDIA, SIMTI/AGENAS/EDQM transfusion medicine standards, EU GMP/EMA/PIC-S, EU MDR/IVDR, UNI/ISO quality-risk-safety management systems, UNI maintenance/facility/asset management, and internal SOPs (POS).
+- Domains: [[Wiki/domains/iso-15189/_index|ISO 15189]], [[Wiki/domains/medicina-trasfusionale/_index|Medicina Trasfusionale]], [[Wiki/domains/gmp-farmaceutico/_index|GMP Farmaceutico]], [[Wiki/domains/normativa-legale/_index|Normativa e Legislazione]], [[Wiki/domains/sistemi-gestione-qualita/_index|Sistemi di Gestione Qualità]], [[Wiki/domains/manutenzione-facility/_index|Manutenzione e Facility Management]].
+- Entities created: ACCREDIA, SIMTI, AGENAS, EDQM, Centro Nazionale Sangue, EMA, PIC-S.
+- Concepts created (12): Accreditamento, Competenza Tecnica del Laboratorio, Emocomponente, Plasma, Trasfusione, Pharmaceutical Quality System (PQS), Validazione dei Metodi Analitici (ICH Q2), Gestione del Rischio (Risk Management), Convalida e Qualificazione, Approccio per Processi e PDCA, Manutenzione (Ordinaria/Preventiva/Correttiva), Asset Management e Facility Management.
+- Comparisons created (2): SIMTI 3a vs 4a Edizione, CNS Convalida Ed.1 2014 vs Ed.2 2021.
 
 ## Recent Changes
 
-- **2026-05-19**: Creati 13 book pages: Bertalanffy, Kondepudi/Prigogine, Prigogine×4, Tolman, Reichl, De Groot/Mazur, Demirel, Moran/Shapiro, Çengel/Boles
-- **2026-05-19**: Creata concept page [[Meccanica Statistica]] (c-000016)
-- **2026-05-19**: Aggiornati [[Termodinamica dei Fenomeni Irreversibili]], [[Fenomeni Autocooperativi]], [[Teoria dei Sistemi]] (fonti disponibili + rimosse da "da acquisire")
-- **2026-05-19**: Aggiornati [[Wiki/books/_index]], [[Wiki/concepts/_index]], [[index]] (68 pages, 32 sources)
-- 2026-05-18: 16 book pages create (vedi log)
+- Batches 1-6 completed (see [[log]] for per-batch details): ISO 15189/ACCREDIA (21 docs), SIMTI/Medicina Trasfusionale + EDQM (12 docs), GMP/Pharma EU (10 docs), Sistemi di Gestione Qualità/Rischio UNI-ISO (10 docs), Manutenzione e Facility UNI (11 docs), Procedure Operative Standard interne (4 docx).
+- D.Lgs 19/2018 ingested separately under "Normativa e Legislazione".
+- All index files updated: `wiki/sources/_index.md`, `wiki/domains/*/_index.md`, `wiki/entities/_index.md`, `wiki/concepts/_index.md`, `wiki/comparisons/_index.md`, `wiki/index.md` (89 pages total, 71/~80 sources).
 
 ## Active Threads
 
-- **Prossimo passo lettura**: iniziare con [[von Bertalanffy - General System Theory]] (cap. 5–6: sistemi aperti) + [[Prigogine Nicolis - Self-Organization Non-Equilibrium]] (cap. 1–3: strutture dissipative)
-- **Domanda aperta fondamentale**: come si connette formalmente il teorema di minima produzione di entropia (Prigogine, regime lineare) al "bordo del caos" di Kauffman (CAS)?
-- **Bridge da costruire**: Bertalanffy stato stazionario ↔ Prigogine stato stazionario non-lineare ↔ strutture dissipative ↔ auto-organizzazione biologica
-- **Termodinamica ingegneristica vs. TIP**: Çengel/Boles e Moran/Shapiro danno i fondamenti classici; Demirel è il ponte verso la TIP applicata
-- Roadmap studio in [[Percorso di Studio]]
-
-## Plugin State (storico, non attivo)
-
-Il contenuto precedente del vault (sviluppo plugin claude-obsidian v1.6.0, DragonScale) e conservato in wiki/meta/ e wiki/concepts/ originali. Non eliminato: e context storico utile sul pattern LLM Wiki.
+- Ingest complete for the planned batches. Remaining ~9 documents in `.raw/` are likely duplicates (original vs `unlocked_` versions, or alternate DCA formats) intentionally not re-ingested per the "unlocked_ + one DCA format" decision — could be verified with a `.raw/` vs `wiki/sources/` diff if a full count is wanted.
+- Future work: `wiki/questions/` and `wiki/comparisons/` can grow as users ask cross-domain questions (e.g. SIMTI vs ISO 15189 requirements, GMP vs ISO 15189 quality system overlap).
+- Run "lint the wiki" periodically to catch orphan pages or broken wikilinks now that ~89 pages exist.

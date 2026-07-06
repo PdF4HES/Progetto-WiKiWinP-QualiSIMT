@@ -1,55 +1,35 @@
 ---
 type: meta
-title: "Concepts Index"
-updated: 2026-04-07
+title: Concepts Index
+updated: 2026-06-13
 tags:
   - meta
   - index
-  - concept
-domain: knowledge-management
 status: evergreen
 related:
   - "[[index]]"
-  - "[[dashboard]]"
-  - "[[Wiki Map]]"
-  - "[[Hot Cache]]"
-  - "[[LLM Wiki Pattern]]"
-  - "[[Compounding Knowledge]]"
-  - "[[LLM Wiki Pattern]]"
-  - "[[Hot Cache]]"
-  - "[[Compounding Knowledge]]"
+  - "[[Wiki/sources/_index]]"
 ---
 
 # Concepts Index
 
-Navigation: [[index]] | [[Wiki/entities/_index|Entities]] | [[Wiki/sources/_index|Sources]]
+Navigation: [[index]] | [[Wiki/sources/_index|Sources]] | [[Wiki/domains/_index|Domains]]
 
-All concept pages — ideas, patterns, and frameworks extracted from sources.
-
----
-
-## Knowledge Management
-
-- [[LLM Wiki Pattern]] — the core architecture for persistent, compounding knowledge bases
-- [[Hot Cache]] — ~500-word session context file, updated after every ingest
-- [[Compounding Knowledge]] — why the wiki grows more valuable over time, unlike RAG
-- [[DragonScale Memory]] — memory-layer spec: fold operator, deterministic page addresses, semantic tiling, boundary-first autoresearch (status: shipped v0.4, all four mechanisms opt-in)
-- [[Persistent Wiki Artifact]]: durable Markdown page as the LLM's memory object (developing)
-- [[Source-First Synthesis]]: provenance discipline for LLM wiki layers (developing)
-- [[Query-Time Retrieval]]: query synthesis with citations, complementary to Obsidian search (developing)
+Concetti trasversali (es. accreditamento, tracciabilità, qualificazione, convalida, gestione del rischio) che ricorrono in più domini.
 
 ---
 
-## Sistemi / Teoria
+## Concetti
 
-- [[Teoria dei Sistemi]] — GST (Bertalanffy), cibernetica (Wiener), system dynamics (Forrester) (developing)
-- [[Ingegneria dei Sistemi]] — INCOSE, V-Model, MBSE, SysML (developing)
-
-## Termodinamica
-
-- [[Termodinamica dei Fenomeni Irreversibili]] — TIP, Onsager, Prigogine, strutture dissipative (developing)
-- [[Meccanica Statistica]] — Boltzmann, ensemble di Gibbs, teorema H, FDT (developing)
-
-## Auto-Organizzazione
-
-- [[Fenomeni Autocooperativi]] — sinergetica (Haken), strutture dissipative (Prigogine), CAS (Kauffman) (developing)
+- [[Wiki/concepts/Accreditamento|Accreditamento]] — definizione, base normativa, Scopo di Accreditamento
+- [[Wiki/concepts/Competenza Tecnica del Laboratorio|Competenza Tecnica del Laboratorio]] — competenza di personale, risorse, processi e relativa verifica
+- [[Wiki/concepts/Emocomponente|Emocomponente]] — definizione, lavorazione, distinzione da emoderivati
+- [[Wiki/concepts/Plasma|Plasma]] — duplice uso trasfusionale/frazionamento, requisiti EDQM Fattore VIII
+- [[Wiki/concepts/Trasfusione|Trasfusione]] — percorso clinico, Patient Blood Management, emovigilanza
+- [[Wiki/concepts/Pharmaceutical Quality System (PQS)|Pharmaceutical Quality System (PQS)]] — sistema di qualità farmaceutica GMP, ponte con il sistema qualità trasfusionale
+- [[Wiki/concepts/Validazione dei Metodi Analitici (ICH Q2)|Validazione dei Metodi Analitici (ICH Q2)]] — quadro ICH Q2, ponte tra GMP e competenza tecnica di laboratorio ISO 15189
+- [[Wiki/concepts/Gestione del Rischio (Risk Management)|Gestione del Rischio (Risk Management)]] — principi/framework/processo ISO 31000, ponte con risk-based thinking ISO 9001/15189 e QRM GMP
+- [[Wiki/concepts/Convalida e Qualificazione|Convalida e Qualificazione]] — convalida, IQ/OQ/PQ, change control, percorso CNS con FMECA/IPR
+- [[Wiki/concepts/Approccio per Processi e PDCA|Approccio per Processi e PDCA]] — approccio per processi e ciclo PDCA di ISO 9001, mappato sulla HLS condivisa
+- [[Wiki/concepts/Manutenzione (Ordinaria, Preventiva, Correttiva)|Manutenzione (Ordinaria, Preventiva, Correttiva)]] — taxonomy tecnica (preventiva/correttiva) e contabile (ordinaria/straordinaria) della manutenzione
+- [[Wiki/concepts/Asset Management e Facility Management|Asset Management e Facility Management]] — framework HLS paralleli ISO 55001/41001 applicati a apparecchiature e infrastrutture SIMT
