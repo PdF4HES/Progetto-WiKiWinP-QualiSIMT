@@ -1,7 +1,7 @@
 ---
 type: meta
 title: Wiki Index
-updated: 2026-06-13
+updated: 2026-10-12
 tags:
   - meta
   - index
@@ -18,7 +18,7 @@ related:
 
 # Wiki Index
 
-Last updated: 2026-06-14 | Total pages: 89 | Sources ingested: 71 / ~80
+Last updated: 2026-10-12 | Total pages: 94 | Sources ingested: 72 / ~81
 
 Navigation: [[overview]] | [[log]] | [[hot]] | [[Wiki/domains/_index|Domains]] | [[Wiki/sources/_index|Sources]] | [[Wiki/entities/_index|Entities]] | [[Wiki/concepts/_index|Concepts]]
 

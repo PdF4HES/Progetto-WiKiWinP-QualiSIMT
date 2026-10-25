@@ -1,7 +1,7 @@
 ---
 type: meta
 title: Sources Index
-updated: 2026-06-13
+updated: 2026-10-12
 tags:
   - meta
   - index
@@ -85,6 +85,7 @@ Una pagina di sintesi per ogni documento in `.raw/`.
 ## Normativa e Legislazione
 
 - [[Wiki/sources/D.Lgs 19-2018|D.Lgs 19/2018]] — attuazione Direttiva (UE) 2016/1214, sistema di qualità per i servizi trasfusionali, richiama le GPGs EDQM
+- [[Wiki/sources/Regolamento UE 2024-1938 - SoHO|Regolamento (UE) 2024/1938 — Sostanze di Origine Umana (SoHO)]] — nuovo quadro UE unico per sangue, tessuti e cellule; abroga dir. 2002/98/CE e 2004/23/CE dal 7.8.2027
 
 ---
 

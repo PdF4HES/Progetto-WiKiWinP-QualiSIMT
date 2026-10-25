@@ -5,7 +5,7 @@ entity_type: organization
 role: "European Directorate for the Quality of Medicines & HealthCare (Consiglio d'Europa) - standard tecnici per emocomponenti"
 first_mentioned: "[[Wiki/sources/EDQM - Guide Blood 19th Edition]]"
 created: 2026-06-13
-updated: 2026-06-13
+updated: 2026-10-12
 tags:
   - entity
   - edqm
@@ -29,6 +29,7 @@ L'EDQM (European Directorate for the Quality of Medicines & HealthCare) è la di
 - La 22a edizione introduce due nuovi capitoli: Chapter 7 (uso topico/iniettivo, monografia Serum Eye Drops) e Chapter 13 (Blood Supply Contingency Planning), e risponde al Regolamento (UE) 2024/1938 sulle sostanze di origine umana (SoHO).
 - L'[[Wiki/sources/Accordo Stato Regioni 25.3.2021 - Requisiti Minimi Servizi Trasfusionali|Accordo Stato-Regioni 25.3.2021]] recepisce esplicitamente le GPGs della 19a edizione (2017) come base dei requisiti minimi italiani.
 - Le modifiche tra edizioni sono documentate nel "Change Log and Background Document" (22a edizione, 66 pagine).
+- Nel [[Wiki/sources/Regolamento UE 2024-1938 - SoHO|Regolamento (UE) 2024/1938 (SoHO)]] (dove è indicata come "DEQM") gli orientamenti tecnici EDQM su gestione della qualità, protezione di donatori e riceventi e pianificazione di emergenza danno **presunzione di conformità** in ispezione (artt. 27.6, 37.2, 56.4, 59.4). Gli emocomponenti conformi alle monografie della Guida EDQM indicata sulla piattaforma UE sono considerati **preparazioni di SoHO autorizzate** (art. 82.2).
 
 ## Connections
 
@@ -37,9 +38,11 @@ L'EDQM (European Directorate for the Quality of Medicines & HealthCare) è la di
 - [[Wiki/sources/EDQM - Change-log and Background Document 22nd Edition]] — documento delle modifiche tra edizioni.
 - [[Wiki/sources/Accordo Stato Regioni 25.3.2021 - Requisiti Minimi Servizi Trasfusionali]] — recepimento normativo italiano delle GPGs EDQM.
 - [[Wiki/entities/SIMTI|SIMTI]] — gli standard SIMTI si allineano progressivamente alle edizioni EDQM.
+- [[Wiki/sources/Regolamento UE 2024-1938 - SoHO]]: attribuisce agli orientamenti EDQM un ruolo regolatorio diretto; [[Wiki/entities/ECDC|ECDC]] copre il versante delle malattie trasmissibili.
 
 ## Sources
 
 - [[Wiki/sources/EDQM - Guide Blood 19th Edition]]
 - [[Wiki/sources/EDQM - Guide to Preparation Use Quality Assurance Blood Components 22nd Ed]]
 - [[Wiki/sources/EDQM - Change-log and Background Document 22nd Edition]]
+- [[Wiki/sources/Regolamento UE 2024-1938 - SoHO]]

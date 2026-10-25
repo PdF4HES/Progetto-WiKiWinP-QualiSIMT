@@ -1,7 +1,7 @@
 ---
 type: meta
 title: Medicina Trasfusionale
-updated: 2026-06-13
+updated: 2026-10-12
 tags:
   - meta
   - index
@@ -29,6 +29,8 @@ Vedi sezione "Medicina Trasfusionale (SIMTI / AGENAS / EDQM)" in [[Wiki/sources/
 - [[Wiki/concepts/Emocomponente|Emocomponente]]
 - [[Wiki/concepts/Plasma|Plasma]]
 - [[Wiki/concepts/Trasfusione|Trasfusione]]
+- [[Wiki/concepts/Vigilanza ed Emovigilanza|Vigilanza ed Emovigilanza]]
+- [[Wiki/concepts/Sostanze di Origine Umana (SoHO)|Sostanze di Origine Umana (SoHO)]] — nuovo quadro UE per i servizi trasfusionali (vedi [[Wiki/sources/Regolamento UE 2024-1938 - SoHO|Reg. 2024/1938]])
 
 ## Confronti
 
@@ -36,4 +38,4 @@ Vedi sezione "Medicina Trasfusionale (SIMTI / AGENAS / EDQM)" in [[Wiki/sources/
 
 ## Open questions
 
--
+- Gap analysis tra art. 37 del Reg. SoHO (13 aree del SGQ), standard SIMTI 4a ed. e ISO 15189:2024: candidato per una pagina in `comparisons/`.

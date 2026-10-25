@@ -7,7 +7,7 @@ aliases:
   - "Atto trasfusionale"
   - "Transfusion"
 created: 2026-06-13
-updated: 2026-06-13
+updated: 2026-10-12
 tags:
   - concept
   - medicina-trasfusionale
@@ -47,9 +47,11 @@ Il principio cardine del PBM è che la trasfusione "evitabile" va prevenuta: il 
 - [[Wiki/sources/Legge 219-2005 - Nuova Disciplina Attivita Trasfusionali|Legge 219/2005]] — art. 5 (LEA), Allegato 1 (definizione emovigilanza).
 - [[Wiki/sources/SIMTI - Manuale Standard Medicina Trasfusionale 4a Edizione 2024|SIMTI 4a Edizione]] — Sezione D (Assegnazione e distribuzione emocomponenti allogenici).
 - [[Wiki/sources/EDQM - Guide to Preparation Use Quality Assurance Blood Components 22nd Ed|EDQM 22a Edizione]] — Chapter 11 (Quality system for clinical use) e Chapter 12 (Haemovigilance).
+- [[Wiki/concepts/Vigilanza ed Emovigilanza|Vigilanza ed Emovigilanza]]: notifica di SAR/SAE e ciclo di indagine secondo il [[Wiki/sources/Regolamento UE 2024-1938 - SoHO|Regolamento (UE) 2024/1938 (SoHO)]]. Il regolamento richiede anche il consenso del ricevente e l'**uso ottimale** delle SoHO (art. 58.12-15) e cita il Patient Blood Management (considerando 67).
 
 ## Sources
 
 - [[Wiki/sources/WiKi - Trasfusione]]
 - [[Wiki/sources/CNS - Linee Guida Patient Blood Management]]
 - [[Wiki/sources/Decreto Ministero Salute 2.11.2015 - Requisiti Qualita Sicurezza Sangue]]
+- [[Wiki/sources/Regolamento UE 2024-1938 - SoHO]]

@@ -2,7 +2,7 @@
 type: overview
 title: Wiki Overview
 created: 2026-06-13
-updated: 2026-06-14
+updated: 2026-10-12
 tags:
   - meta
   - overview
@@ -51,9 +51,10 @@ wiki/
 
 ## Stato Corrente
 
-- Pages totali: 89
-- Sources ingerite: 71 / ~80 documenti in `.raw/` (i restanti sono perlopiù duplicati/varianti non canoniche)
-- Entità: 7 (ACCREDIA, SIMTI, AGENAS, EDQM, Centro Nazionale Sangue, EMA, PIC-S)
-- Concetti: 12
+- Pages totali: 94
+- Sources ingerite: 72 / ~81 documenti in `.raw/` (i restanti sono perlopiù duplicati/varianti non canoniche)
+- Entità: 9 (ACCREDIA, SIMTI, AGENAS, EDQM, Centro Nazionale Sangue, EMA, PIC-S, ECDC, SoHO Coordination Board)
+- Concetti: 14
 - Confronti: 2
-- Ultimo aggiornamento: 2026-06-14 — ingest completo dei 6 batch pianificati (ISO 15189/ACCREDIA, Medicina Trasfusionale, GMP/Pharma, Sistemi di Gestione Qualità, Manutenzione/Facility, POS interne)
+- Ultimo aggiornamento: 2026-10-12 — ingest del Regolamento (UE) 2024/1938 (SoHO), nuovo quadro UE per sangue, tessuti e cellule che abroga le dir. 2002/98/CE e 2004/23/CE dal 7.8.2027
+- Aggiornamento precedente: 2026-06-14 — ingest completo dei 6 batch pianificati (ISO 15189/ACCREDIA, Medicina Trasfusionale, GMP/Pharma, Sistemi di Gestione Qualità, Manutenzione/Facility, POS interne)

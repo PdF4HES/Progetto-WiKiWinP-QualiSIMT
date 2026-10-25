@@ -10,7 +10,7 @@ key_claims:
   - "La numerazione dei capitoli 7-10 viene riorganizzata: vecchio Ch.7 (PAD) -> Ch.8, vecchio Ch.8 (Immunohaematology) -> Ch.9, vecchio Ch.9 (TTI screening) -> Ch.10, vecchio Ch.10 (Haemovigilance) -> Ch.12 (ristrutturato)"
   - "Nuovi capitoli 7 (uso topico/iniettivo, monografia Serum Eye Drops) e 13 (Blood Supply Contingency Planning, risposta al Regolamento UE 2024/1938 SoHO)"
 created: 2026-06-13
-updated: 2026-06-13
+updated: 2026-10-12
 tags:
   - source
   - edqm
@@ -40,7 +40,7 @@ Documento di accompagnamento (66 pagine) alla 22a edizione della Guide EDQM, che
 - **Chapter 5 (Monographs)**, Parte D (Plasma): D-1 Fresh Frozen Plasma — il Fattore VIII medio deve essere ≥70 UI/100mL dopo congelamento/scongelamento, con nota a piè di pagina che almeno il 90% delle unità testate deve contenere ≥50 UI/100mL (Tabella 5D-1); chiarimenti sullo scongelamento per D-2/D-3/D-4.
 - **Riorganizzazione capitoli 7-10/12**: vecchio Ch.7 (Pre-deposit Autologous Donation) → **Ch.8**; vecchio Ch.8 (Immunohaematology) → **Ch.9**; vecchio Ch.9 (TTI screening) → **Ch.10**; vecchio Ch.10 (Haemovigilance) → **Ch.12** (ristrutturato).
 - **Nuovo Chapter 7**: uso topico/iniettivo di emocomponenti, con nuova monografia "Serum Eye Drops" (collirio di siero).
-- **Nuovo Chapter 13**: Blood Supply Contingency Planning, basato sulla guideline EDQM B-SCEP, risposta diretta al Regolamento (UE) 2024/1938 (SoHO).
+- **Nuovo Chapter 13**: Blood Supply Contingency Planning, basato sulla guideline EDQM B-SCEP, risposta diretta al [[Wiki/sources/Regolamento UE 2024-1938 - SoHO|Regolamento (UE) 2024/1938 (SoHO)]] (Capo VIII, artt. 62-67: piani di emergenza e continuità della fornitura).
 - **Definitions**: nuovi termini aggiunti — blood supply, blood system, contingency planning, emergency preparedness, incident, near-miss event, regulatory oversight body, serious adverse event, serious adverse reaction, seriousness; termini modificati — adverse event, adverse reaction, blood container, imputability.
 - **Appendix 1**: revisionata con una nuova colonna per i donatori dedicati esclusivamente al frazionamento del plasma; le domande sul rischio sessuale sono state sostituite con un rinvio alle linee guida nazionali.
 

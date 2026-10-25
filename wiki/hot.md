@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Hot Cache"
-updated: 2026-06-14T00:00:00
+updated: 2026-10-12T00:00:00
 tags:
   - meta
   - hot-cache
@@ -18,24 +18,26 @@ Navigation: [[index]] | [[log]] | [[overview]]
 
 ## Last Updated
 
-2026-06-14. Completed the full batched ingest of the QualiSIMT vault: 71 of ~80 source documents from `.raw/` are now summarized as pages in `wiki/sources/`, organized across 6 domains, with supporting entity, concept, and comparison pages.
+2026-10-12. Ho ingerito il **Regolamento (UE) 2024/1938 sulle sostanze di origine umana (SoHO)**, unica nuova fonte comparsa in `.raw/` dopo il batch di giugno. Il vault conta ora 72 fonti e 94 pagine.
 
 ## Key Recent Facts
 
-- Vault domain: ISO 15189:2024 lab accreditation, ACCREDIA, SIMTI/AGENAS/EDQM transfusion medicine standards, EU GMP/EMA/PIC-S, EU MDR/IVDR, UNI/ISO quality-risk-safety management systems, UNI maintenance/facility/asset management, and internal SOPs (POS).
-- Domains: [[Wiki/domains/iso-15189/_index|ISO 15189]], [[Wiki/domains/medicina-trasfusionale/_index|Medicina Trasfusionale]], [[Wiki/domains/gmp-farmaceutico/_index|GMP Farmaceutico]], [[Wiki/domains/normativa-legale/_index|Normativa e Legislazione]], [[Wiki/domains/sistemi-gestione-qualita/_index|Sistemi di Gestione Qualità]], [[Wiki/domains/manutenzione-facility/_index|Manutenzione e Facility Management]].
-- Entities created: ACCREDIA, SIMTI, AGENAS, EDQM, Centro Nazionale Sangue, EMA, PIC-S.
-- Concepts created (12): Accreditamento, Competenza Tecnica del Laboratorio, Emocomponente, Plasma, Trasfusione, Pharmaceutical Quality System (PQS), Validazione dei Metodi Analitici (ICH Q2), Gestione del Rischio (Risk Management), Convalida e Qualificazione, Approccio per Processi e PDCA, Manutenzione (Ordinaria/Preventiva/Correttiva), Asset Management e Facility Management.
-- Comparisons created (2): SIMTI 3a vs 4a Edizione, CNS Convalida Ed.1 2014 vs Ed.2 2021.
+- [[Wiki/sources/Regolamento UE 2024-1938 - SoHO|Reg. (UE) 2024/1938]]: un unico quadro UE per sangue, tessuti e cellule e ogni altra SoHO. Abroga le dir. 2002/98/CE e 2004/23/CE dal **7.8.2027**, data generale di applicazione.
+- Tassonomia: **ente SoHO** (registrazione) → **centro SoHO** (autorizzazione e ispezione al massimo ogni 4 anni) → **preparazione di SoHO** (autorizzazione). Il SIMT è un centro SoHO; un servizio trasfusionale già autorizzato è considerato centro autorizzato (art. 81). Gli emocomponenti conformi alle monografie EDQM sono considerati preparazioni autorizzate (art. 82).
+- Gli orientamenti **EDQM** (qualità, donatori, riceventi, emergenza) ed **ECDC** (malattie trasmissibili) danno presunzione di conformità in ispezione (art. 27.6).
+- L'art. 37 prevede un SGQ con 13 aree procedurali: competenze, qualifica e convalida anche IT, KPI, quarantena e rilascio, richiami, audit, terzi, non conformità, reclami, tracciabilità e vigilanza, continuità.
+- Tracciabilità dei dati per 30 anni. Il codice SEC **non** si applica a sangue ed emocomponenti (art. 43.2.b). Vigilanza SAR/SAE con notifica e indagine (art. 44); piani di emergenza per gli enti critici (art. 67).
+- Domini del vault: ISO 15189/ACCREDIA, Medicina Trasfusionale, GMP/Farmaceutico, Normativa, Sistemi di Gestione Qualità, Manutenzione/Facility.
 
 ## Recent Changes
 
-- Batches 1-6 completed (see [[log]] for per-batch details): ISO 15189/ACCREDIA (21 docs), SIMTI/Medicina Trasfusionale + EDQM (12 docs), GMP/Pharma EU (10 docs), Sistemi di Gestione Qualità/Rischio UNI-ISO (10 docs), Manutenzione e Facility UNI (11 docs), Procedure Operative Standard interne (4 docx).
-- D.Lgs 19/2018 ingested separately under "Normativa e Legislazione".
-- All index files updated: `wiki/sources/_index.md`, `wiki/domains/*/_index.md`, `wiki/entities/_index.md`, `wiki/concepts/_index.md`, `wiki/comparisons/_index.md`, `wiki/index.md` (89 pages total, 71/~80 sources).
+- Pagine create: fonte Reg. 2024/1938; entità [[Wiki/entities/ECDC|ECDC]] e [[Wiki/entities/SoHO Coordination Board (SCB)|SoHO Coordination Board (SCB)]]; concetti [[Wiki/concepts/Sostanze di Origine Umana (SoHO)|Sostanze di Origine Umana (SoHO)]] e [[Wiki/concepts/Vigilanza ed Emovigilanza|Vigilanza ed Emovigilanza]].
+- Pagine aggiornate: EDQM, Emocomponente, Plasma, Trasfusione, AGENAS, EDQM 22a ed. e Change-log, MDR, IVDR, gli indici (sources, entities, concepts, domini normativa e trasfusionale), index e overview.
 
 ## Active Threads
 
-- Ingest complete for the planned batches. Remaining ~9 documents in `.raw/` are likely duplicates (original vs `unlocked_` versions, or alternate DCA formats) intentionally not re-ingested per the "unlocked_ + one DCA format" decision — could be verified with a `.raw/` vs `wiki/sources/` diff if a full count is wanted.
-- Future work: `wiki/questions/` and `wiki/comparisons/` can grow as users ask cross-domain questions (e.g. SIMTI vs ISO 15189 requirements, GMP vs ISO 15189 quality system overlap).
-- Run "lint the wiki" periodically to catch orphan pages or broken wikilinks now that ~89 pages exist.
+- Date transitorie degli artt. 81-84: in questa copia del testo risultano incoerenti (riportano il 2024 invece del 2027). Vanno verificate su eventuali rettifiche in GU UE.
+- Prossimo passo suggerito: un confronto "Reg. SoHO art. 37 vs SIMTI 4a ed. vs ISO 15189:2024" in `comparisons/`.
+- Non è ancora nota l'autorità nazionale SoHO italiana, né come verranno riallineati L. 219/2005 e i D.Lgs 207/208/261/2007 e 19/2018.
+- DragonScale: `scripts/allocate-address.sh` fallisce perché `flock` non è disponibile in Git Bash. Nessuna pagina del vault ha un `address:`.
+- Eseguire periodicamente "lint the wiki".

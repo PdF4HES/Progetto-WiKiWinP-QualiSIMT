@@ -1,0 +1,36 @@
+{
+  "sources": {
+    ".raw/Regolamento UE 2024_1938 - Sui Parametri di Qualità e Sicurezza per le Sostanze di Origine Umana destinate all'applicazione sugli esseri umani.pdf": {
+      "hash": "9bf172a8f1ee25e7cc64a0b03bf20809",
+      "ingested_at": "2026-10-12",
+      "pages_created": [
+        "wiki/sources/Regolamento UE 2024-1938 - SoHO.md",
+        "wiki/entities/ECDC.md",
+        "wiki/entities/SoHO Coordination Board (SCB).md",
+        "wiki/concepts/Sostanze di Origine Umana (SoHO).md",
+        "wiki/concepts/Vigilanza ed Emovigilanza.md"
+      ],
+      "pages_updated": [
+        "wiki/entities/EDQM.md",
+        "wiki/concepts/Emocomponente.md",
+        "wiki/concepts/Plasma.md",
+        "wiki/concepts/Trasfusione.md",
+        "wiki/sources/AGENAS - Definizione Standard Medicina Trasfusionale.md",
+        "wiki/sources/EDQM - Guide to Preparation Use Quality Assurance Blood Components 22nd Ed.md",
+        "wiki/sources/EDQM - Change-log and Background Document 22nd Edition.md",
+        "wiki/sources/EU Regolamento 745-2017 - MDR.md",
+        "wiki/sources/EU Regolamento 746-2017 - IVDR.md",
+        "wiki/sources/_index.md",
+        "wiki/entities/_index.md",
+        "wiki/concepts/_index.md",
+        "wiki/domains/normativa-legale/_index.md",
+        "wiki/domains/medicina-trasfusionale/_index.md",
+        "wiki/index.md",
+        "wiki/overview.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
+    }
+  },
+  "address_map": {}
+}

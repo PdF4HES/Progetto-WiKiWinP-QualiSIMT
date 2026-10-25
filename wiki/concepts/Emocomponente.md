@@ -7,7 +7,7 @@ aliases:
   - "Blood Component"
   - "Componente del sangue"
 created: 2026-06-13
-updated: 2026-06-13
+updated: 2026-10-12
 tags:
   - concept
   - medicina-trasfusionale
@@ -45,8 +45,10 @@ La distinzione emocomponente/emoderivato determina il regime regolatorio applica
 - [[Wiki/concepts/Trasfusione|Trasfusione]] — l'emocomponente è l'oggetto materiale dell'atto trasfusionale.
 - [[Wiki/sources/SIMTI - Manuale Standard Medicina Trasfusionale 4a Edizione 2024|SIMTI 4a Edizione]] — Sezione C (Produzione, qualificazione biologica e validazione) disciplina la lavorazione degli emocomponenti.
 - [[Wiki/sources/EDQM - Guide to Preparation Use Quality Assurance Blood Components 22nd Ed|EDQM 22a Edizione]] — Chapter 5, monografie dei componenti (Parti A-E).
+- [[Wiki/sources/Regolamento UE 2024-1938 - SoHO|Regolamento (UE) 2024/1938 (SoHO)]]: definisce il "componente del sangue" (art. 3.4) e inquadra gli emocomponenti come **preparazioni di SoHO**. Quelli conformi alle monografie EDQM sono considerati autorizzati (art. 82.2); il codice unico europeo SEC non si applica (art. 43.2.b).
 
 ## Sources
 
 - [[Wiki/sources/WiKi - Emocomponente]]
 - [[Wiki/sources/Legge 219-2005 - Nuova Disciplina Attivita Trasfusionali]] (Allegato 1, definizioni)
+- [[Wiki/sources/Regolamento UE 2024-1938 - SoHO]] (art. 3.4, definizione)

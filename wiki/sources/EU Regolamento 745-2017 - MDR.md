@@ -6,7 +6,7 @@ file: ".raw/unlocked_Regolamento UE 745_2017 - Regolamento relativo ai dispositi
 date_published: "2017-05-05"
 confidence: high
 created: 2026-06-13
-updated: 2026-06-13
+updated: 2026-10-12
 tags:
   - source
   - gmp-farmaceutico
@@ -55,3 +55,5 @@ Regolamento (UE) 2017/745 del Parlamento Europeo e del Consiglio del 5 aprile 20
 ## Notes
 
 Documento molto ampio (175 pagine); sono state lette le prime 10 pagine (considerando 1-20, struttura normativa generale) e gli articoli 1-2 (definizioni) estratti dal testo completo. La struttura a Capi/Allegati è stata mappata tramite ricerca di intestazioni (CAPO/ALLEGATO) sull'intero documento ma il contenuto degli Allegati e degli articoli successivi al 2 non è stato letto in dettaglio. Documento di riferimento per la regolamentazione dei dispositivi medici, complementare a [[EU Regolamento 746-2017 - IVDR]] (dispositivi diagnostici in vitro).
+
+Interfaccia con il [[Wiki/sources/Regolamento UE 2024-1938 - SoHO|Regolamento (UE) 2024/1938 (SoHO)]]: regola dell'azione principale/accessoria per le combinazioni SoHO-dispositivo (art. 2.8); stato di certificazione CE di attrezzature e reagenti a contatto con le SoHO nelle domande di autorizzazione (art. 39.2.b.v); incidenti gravi e azioni correttive di sicurezza MDR/IVDR comunicati agli enti SoHO (artt. 33.10, 44.5).

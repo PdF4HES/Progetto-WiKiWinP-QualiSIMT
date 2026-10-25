@@ -10,7 +10,7 @@ key_claims:
   - "Introduce due nuovi capitoli: Chapter 7 (Topical use and injection of blood components) e Chapter 13 (Blood Supply Contingency Planning)"
   - "Rinumera/ristruttura i capitoli precedenti: PAD diventa Ch.8, Immunohaematology Ch.9, TTI screening Ch.10, Haemovigilance Ch.12 (ristrutturato)"
 created: 2026-06-13
-updated: 2026-06-13
+updated: 2026-10-12
 tags:
   - source
   - edqm
@@ -63,3 +63,5 @@ Il Foreword richiama la fondazione del Consiglio d'Europa (1949, 46 stati membri
 ## Notes
 
 Documento di 482 pagine, text-extractable. Lette le prime 15 pagine (TOC completo dettagliato e inizio Foreword). Il contenuto dei capitoli e delle monografie non è stato letto in dettaglio in questa sessione — per approfondimenti, riferirsi a `C:\tmp\pdfwork\EDQM22_p1_15.txt` o al PDF originale. Confrontare con [[EDQM - Guide Blood 19th Edition]] (edizione precedente) e [[EDQM - Change-log and Background Document 22nd Edition]] (dettaglio delle modifiche rispetto alla precedente edizione, presumibilmente la 21a).
+
+Testo del regolamento ingerito: [[Wiki/sources/Regolamento UE 2024-1938 - SoHO]]. Il regolamento attribuisce alle monografie e agli orientamenti EDQM presunzione di conformità (art. 27.6) e lo status di "preparazione di SoHO autorizzata" agli emocomponenti conformi alle monografie (art. 82.2).

@@ -10,7 +10,7 @@ key_claims:
   - "La Rete Trasfusionale Regionale si articola in attività di produzione (filiera farmaceutica) e attività clinico-assistenziali Hub & Spoke"
   - "Propone un Ente strumentale regionale/sovraregionale per la Governance della filiera produttiva"
 created: 2026-06-13
-updated: 2026-06-13
+updated: 2026-10-12
 tags:
   - source
   - agenas
@@ -56,3 +56,5 @@ Documento (46 pagine) elaborato dal Comitato Tecnico Scientifico istituito press
 ## Notes
 
 Documento di 46 pagine, estratto testo completo via pypdf e letto integralmente (sommario, capp. 1-10 + tabelle). Allegati (capp. 11-14, pagine 33-85+) non analizzati in dettaglio. Riferimenti normativi incrociati con [[Legge 219-2005 - Nuova Disciplina Attivita Trasfusionali]] e con l'[[Accordo Stato Regioni 25.3.2021 - Requisiti Minimi Servizi Trasfusionali]].
+
+Testo del regolamento ingerito: [[Wiki/sources/Regolamento UE 2024-1938 - SoHO]] (applicabile dal 7 agosto 2027; i servizi trasfusionali già autorizzati sono considerati centri SoHO autorizzati, art. 81).

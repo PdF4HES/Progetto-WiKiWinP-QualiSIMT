@@ -1,7 +1,7 @@
 ---
 type: meta
 title: Concepts Index
-updated: 2026-06-13
+updated: 2026-10-12
 tags:
   - meta
   - index
@@ -33,3 +33,5 @@ Concetti trasversali (es. accreditamento, tracciabilità, qualificazione, conval
 - [[Wiki/concepts/Approccio per Processi e PDCA|Approccio per Processi e PDCA]] — approccio per processi e ciclo PDCA di ISO 9001, mappato sulla HLS condivisa
 - [[Wiki/concepts/Manutenzione (Ordinaria, Preventiva, Correttiva)|Manutenzione (Ordinaria, Preventiva, Correttiva)]] — taxonomy tecnica (preventiva/correttiva) e contabile (ordinaria/straordinaria) della manutenzione
 - [[Wiki/concepts/Asset Management e Facility Management|Asset Management e Facility Management]] — framework HLS paralleli ISO 55001/41001 applicati a apparecchiature e infrastrutture SIMT
+- [[Wiki/concepts/Sostanze di Origine Umana (SoHO)|Sostanze di Origine Umana (SoHO)]] — tassonomia ente/centro/preparazione del Reg. (UE) 2024/1938
+- [[Wiki/concepts/Vigilanza ed Emovigilanza|Vigilanza ed Emovigilanza]] — SAR/SAE, imputabilità e gravità, notifica, indagine, allerte rapide

@@ -1,7 +1,7 @@
 ---
 type: meta
 title: Operation Log
-updated: 2026-06-13
+updated: 2026-10-12
 tags:
   - meta
   - log
@@ -20,6 +20,14 @@ Navigation: [[index]] | [[hot]] | [[overview]]
 Append-only. New entries go at the TOP. Never edit past entries.
 
 ---
+
+## [2026-10-12] ingest | Regolamento (UE) 2024/1938 - Sostanze di Origine Umana (SoHO)
+- Source: `.raw/Regolamento UE 2024_1938 - Sui Parametri di Qualità e Sicurezza per le Sostanze di Origine Umana destinate all'applicazione sugli esseri umani.pdf`
+- Summary: [[Wiki/sources/Regolamento UE 2024-1938 - SoHO]]
+- Pages created: [[Wiki/entities/ECDC]], [[Wiki/entities/SoHO Coordination Board (SCB)]], [[Wiki/concepts/Sostanze di Origine Umana (SoHO)]], [[Wiki/concepts/Vigilanza ed Emovigilanza]]
+- Pages updated: [[Wiki/entities/EDQM]], [[Wiki/concepts/Emocomponente]], [[Wiki/concepts/Plasma]], [[Wiki/concepts/Trasfusione]], [[Wiki/sources/AGENAS - Definizione Standard Medicina Trasfusionale]], [[Wiki/sources/EDQM - Guide to Preparation Use Quality Assurance Blood Components 22nd Ed]], [[Wiki/sources/EDQM - Change-log and Background Document 22nd Edition]], [[Wiki/sources/EU Regolamento 745-2017 - MDR]], [[Wiki/sources/EU Regolamento 746-2017 - IVDR]], sources/entities/concepts _index, domains normativa-legale e medicina-trasfusionale, [[index]], [[overview]], [[hot]]
+- Key insight: il SIMT diventa un "centro SoHO" con un SGQ in 13 aree (art. 37), largamente sovrapponibile a ISO 15189 e SIMTI. Gli orientamenti EDQM/ECDC danno presunzione di conformità, e gli emocomponenti conformi alle monografie EDQM sono considerati preparazioni autorizzate.
+- Note: nessuna contraddizione con le pagine esistenti. Le date transitorie degli artt. 81-84 risultano incoerenti nel testo sorgente (segnalate con un callout [!gap]). Indirizzi DragonScale non assegnati: l'allocatore fallisce per l'assenza di `flock`.
 
 ## 2026-06-14 | INGEST BATCH 6 | Procedure Operative Standard interne
 

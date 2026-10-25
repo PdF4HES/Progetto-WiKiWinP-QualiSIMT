@@ -6,7 +6,7 @@ file: ".raw/unlocked_Regolamento UE 746_2017 - Regolamento relativo ai dispositi
 date_published: "2017-05-05"
 confidence: high
 created: 2026-06-13
-updated: 2026-06-13
+updated: 2026-10-12
 tags:
   - source
   - gmp-farmaceutico
@@ -55,3 +55,5 @@ Regolamento (UE) 2017/746 del Parlamento Europeo e del Consiglio del 5 aprile 20
 ## Notes
 
 Documento molto ampio (157 pagine); è stata letta la struttura tramite ricerca di intestazioni (CAPO/ALLEGATO) sull'intero documento, e sono stati letti gli articoli 1-2 (ambito di applicazione e definizioni) e l'inizio del Capo VI (Art. 56, valutazione delle prestazioni). Il contenuto degli Allegati e degli articoli intermedi non è stato letto in dettaglio. Documento di riferimento complementare a [[EU Regolamento 745-2017 - MDR]] (dispositivi medici generali); particolarmente rilevante per il dominio dei laboratori medici e servizi trasfusionali (reagenti, kit diagnostici, test di qualificazione biologica).
+
+Interfaccia con il [[Wiki/sources/Regolamento UE 2024-1938 - SoHO|Regolamento (UE) 2024/1938 (SoHO)]]: regola dell'azione principale/accessoria per le combinazioni SoHO-dispositivo (art. 2.8); stato di certificazione CE di attrezzature e reagenti a contatto con le SoHO nelle domande di autorizzazione (art. 39.2.b.v); incidenti gravi e azioni correttive di sicurezza MDR/IVDR comunicati agli enti SoHO (artt. 33.10, 44.5).

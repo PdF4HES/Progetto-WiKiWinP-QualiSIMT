@@ -7,7 +7,7 @@ aliases:
   - "Plasma Fresco Congelato"
   - "Fresh Frozen Plasma (FFP)"
 created: 2026-06-13
-updated: 2026-06-13
+updated: 2026-10-12
 tags:
   - concept
   - medicina-trasfusionale
@@ -45,9 +45,11 @@ Il plasma è una risorsa strategica a duplice uso (clinico e industriale), e il 
 - [[Wiki/sources/EDQM - Guide to Preparation Use Quality Assurance Blood Components 22nd Ed|EDQM 22a Edizione]] — monografie Chapter 5, Parte D (D-1 a D-5).
 - [[Wiki/sources/EDQM - Change-log and Background Document 22nd Edition|EDQM Change-log 22a Ed.]] — modifiche ai requisiti Fattore VIII per FFP (D-1).
 - [[Wiki/sources/Legge 219-2005 - Nuova Disciplina Attivita Trasfusionali|Legge 219/2005]] — artt. 14-16, programma di autosufficienza e frazionamento.
+- [[Wiki/sources/Regolamento UE 2024-1938 - SoHO|Regolamento (UE) 2024/1938 (SoHO)]]: al plasma per frazionamento si applicano le norme SoHO su donatori, raccolta, rilascio e stoccaggio fino alla consegna al fabbricante (art. 2.6). L'import incluso in un Plasma Master File richiede solo la registrazione come ente SoHO (art. 47.2). Il regolamento promuove l'autosufficienza tramite programmi pubblici e non profit di plasmaferesi (considerando 65) e registri sulla frequenza delle donazioni (art. 53.3).
 
 ## Sources
 
 - [[Wiki/sources/WiKi - Plasma]]
 - [[Wiki/sources/AGENAS - Definizione Standard Medicina Trasfusionale]]
 - [[Wiki/sources/EDQM - Change-log and Background Document 22nd Edition]]
+- [[Wiki/sources/Regolamento UE 2024-1938 - SoHO]]
